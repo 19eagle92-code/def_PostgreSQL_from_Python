@@ -2,7 +2,7 @@ import psycopg2
 from сlients import *
 
 # Подключение к БД
-my_pw = "eagle12345678"
+my_pw = input("Введите ваш пароль:")
 conn = psycopg2.connect(database="clients_db", user="postgres", password=my_pw)
 
 with conn.cursor() as cur:
